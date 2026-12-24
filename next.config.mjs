@@ -1,5 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Next.js 16 defaults to Turbopack; an empty config silences the webpack-conflict error.
+  turbopack: {},
   // 性能优化 - Next.js 16 内置优化
   experimental: {
     optimizeServerReact: true,
