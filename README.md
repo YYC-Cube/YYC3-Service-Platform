@@ -1,10 +1,24 @@
 <p align="center">
-  <img src="./public/Family-001.png" alt="YYC3 Service Platform" width="100%" />
+  <img src="./public/yyc3-family.png" alt="YYC3 Service Platform" width="100%" />
 </p>
 
 <div align="center">
 
 # 言语云企业管理系统
+<!-- yyc3:standard-badges -->
+<p align="center">
+  <a href="https://github.com/YYC-Cube/YYC3-Service-Platform/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/YYC-Cube/YYC3-Service-Platform/ci.yml?branch=main&style=flat-square&label=CI" alt="CI"></a>
+  <a href="https://github.com/YYC-Cube/YYC3-Service-Platform/actions/workflows/deploy-pages.yml"><img src="https://img.shields.io/github/actions/workflow/status/YYC-Cube/YYC3-Service-Platform/deploy-pages.yml?branch=main&style=flat-square&label=Pages" alt="Pages"></a>
+  <a href="https://service-platform.yyc3.top"><img src="https://img.shields.io/badge/site-service-platform.yyc3.top-00d4ff?style=flat-square&logo=githubpages&logoColor=white" alt="Live Site"></a>
+  <a href="https://github.com/YYC-Cube/YYC3-Service-Platform"><img src="https://img.shields.io/github/last-commit/YYC-Cube/YYC3-Service-Platform?style=flat-square" alt="Last Commit"></a>
+  <a href="https://github.com/YYC-Cube/YYC3-Service-Platform"><img src="https://img.shields.io/github/languages/top/YYC-Cube/YYC3-Service-Platform?style=flat-square" alt="Top Language"></a>
+  <a href="https://github.com/YYC-Cube/YYC3-Service-Platform"><img src="https://img.shields.io/github/repo-size/YYC-Cube/YYC3-Service-Platform?style=flat-square" alt="Repo Size"></a>
+  <a href="package.json"><img src="https://img.shields.io/badge/version-v2.0.0-blue?style=flat-square" alt="Version"></a>
+  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/contributions-welcome-orange?style=flat-square" alt="Contributing"></a>
+  <a href="CODE_OF_CONDUCT.md"><img src="https://img.shields.io/badge/code_of_conduct-v2.1-red?style=flat-square" alt="Code of Conduct"></a>
+  <a href="SECURITY.md"><img src="https://img.shields.io/badge/security-policy-blueviolet?style=flat-square" alt="Security"></a>
+</p>
+
 
 ### YYC3 Service Platform — 智能 · 融合 · 高效
 
@@ -444,6 +458,40 @@ chore: 构建/工具
 
 ---
 
+<!-- yyc3:architecture -->
+## 🧭 图标可视化架构
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│  🧭 页面与路由层    app/ · 服务门户 / 管理视图 / 设置页面        │
+├──────────────────────────────────────────────────────────────┤
+│  🎨 组件与交互层    components/ · Radix/shadcn · Tailwind 3     │
+│  📱 客户端能力      sidebar-config · mobile-notifications       │
+├──────────────────────────────────────────────────────────────┤
+│  ⚙️ 逻辑与 Worker   lib/ · hooks/ · workers/data-processor      │
+├──────────────────────────────────────────────────────────────┤
+│  🛠️ 交付与质量层    Next 16 Turbopack · Vitest · Lighthouse · CI │
+└──────────────────────────────────────────────────────────────┘
+```
+
+- **页面层**：`app/` 路由与服务界面。
+- **组件层**：`components/` 设计系统与设置/通知组件。
+- **运行时**：Next.js 16 + Turbopack 构建，浏览器端 Worker 处理数据。
+
+
+<!-- yyc3:dev-docs -->
+## 📚 开发文档
+
+| 文档 | 说明 |
+| --- | --- |
+| [00-项目现状审核报告](docs/yyc3-top-20261224/00-项目现状审核报告.md) | 基线、文档/CI/安全现状审核 |
+| [01-任务规划与节点目标](docs/yyc3-top-20261224/01-任务规划与节点目标.md) | 目标、节点与验收标准 |
+| [02-执行日志与进度跟踪](docs/yyc3-top-20261224/02-执行日志与进度跟踪.md) | 实施记录与验证证据 |
+| [03-总结文档与状态同步](docs/yyc3-top-20261224/03-总结文档与状态同步.md) | 交付总结、残留与交接 |
+
+社区规范：[贡献指南](CONTRIBUTING.md) · [行为准则](CODE_OF_CONDUCT.md) · [安全政策](SECURITY.md) · [许可证](LICENSE)
+
+
 ## 📄 许可证
 
 本项目采用 **MIT 许可证** — 详见 [LICENSE](LICENSE) 文件。
@@ -467,3 +515,10 @@ chore: 构建/工具
 Made with ❤️ by YanYu Cloud Team
 
 </div>
+
+---
+
+> ***YanYuCloudCube***
+> *言启象限 | 语枢未来*
+> *Words Initiate Quadrants, Language Serves as Core for Future*
+> *万象归元于云枢 | 深栈智启新纪元*
