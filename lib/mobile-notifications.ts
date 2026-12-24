@@ -5,7 +5,9 @@ export class MobileNotificationService {
   private serviceWorkerRegistration: ServiceWorkerRegistration | null = null
 
   private constructor() {
-    this.init()
+    if (typeof window !== "undefined") {
+      void this.init()
+    }
   }
 
   static getInstance(): MobileNotificationService {
@@ -16,6 +18,7 @@ export class MobileNotificationService {
   }
 
   private async init() {
+    if (typeof window === "undefined") return
     // 检查浏览器支持
     if (!("Notification" in window)) {
       console.warn("此浏览器不支持桌面通知")

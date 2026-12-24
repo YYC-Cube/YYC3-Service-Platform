@@ -40,11 +40,13 @@ const defaultConfig: SidebarConfig = {
 export function SidebarConfig({ onConfigChange }: SidebarConfigProps) {
   const [config, setConfig] = useState<SidebarConfig>(defaultConfig)
   const [currentScreenSize, setCurrentScreenSize] = useState<"mobile" | "tablet" | "desktop">("desktop")
+  const [viewportWidth, setViewportWidth] = useState<number | null>(null)
 
   // 检测当前屏幕尺寸
   useEffect(() => {
     const checkScreenSize = () => {
       const width = window.innerWidth
+      setViewportWidth(width)
       if (width < config.responsiveBreakpoints.mobile) {
         setCurrentScreenSize("mobile")
       } else if (width < config.responsiveBreakpoints.tablet) {
@@ -112,7 +114,7 @@ export function SidebarConfig({ onConfigChange }: SidebarConfigProps) {
             {getScreenIcon(currentScreenSize)}
             <span className="font-medium">当前屏幕: {currentScreenSize}</span>
           </div>
-          <Badge variant="outline">{window.innerWidth}px</Badge>
+          <Badge variant="outline">{viewportWidth === null ? "—" : `${viewportWidth}px`}</Badge>
         </div>
 
         {/* 行为模式选择 */}
